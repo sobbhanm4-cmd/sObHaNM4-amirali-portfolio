@@ -1,0 +1,266 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Portfolio of Amirali Damirchilo — teenage web developer building fast, expressive and useful digital experiences." />
+  <meta name="theme-color" content="#07140f" />
+  <title>Amirali Damirchilo — Creative Web Developer</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@300;400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="preloader" aria-hidden="true">
+    <div class="preloader__inner">
+      <span class="preloader__mark">AD<span>.</span></span>
+      <div class="preloader__track"><i></i></div>
+      <span class="preloader__count">00</span>
+    </div>
+  </div>
+
+  <div class="scroll-progress" aria-hidden="true"><span></span></div>
+  <div class="noise" aria-hidden="true"></div>
+  <div class="cursor cursor--dot" aria-hidden="true"></div>
+  <div class="cursor cursor--ring" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <a class="brand magnetic" href="#home" aria-label="Amirali Damirchilo — Home">
+      <span>AD</span><b>.</b>
+    </a>
+
+    <nav class="site-nav" aria-label="Main navigation">
+      <a href="#home" class="nav-link is-active">Home</a>
+      <a href="#about" class="nav-link">About</a>
+      <a href="#work" class="nav-link">Work</a>
+      <a href="#feedback" class="nav-link">Feedback</a>
+      <a href="#contact" class="nav-link">Contact</a>
+    </nav>
+
+    <div class="header-actions">
+      <button class="theme-toggle magnetic" type="button" aria-label="Switch color theme">
+        <span class="theme-toggle__sun">☼</span>
+        <span class="theme-toggle__moon">◐</span>
+      </button>
+      <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false">
+        <span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero section" id="home" aria-labelledby="hero-title">
+      <canvas id="hero-canvas" aria-hidden="true"></canvas>
+      <div class="hero-grid" aria-hidden="true"></div>
+      <div class="hero-glow hero-glow--one" aria-hidden="true"></div>
+      <div class="hero-glow hero-glow--two" aria-hidden="true"></div>
+
+      <div class="hero-copy">
+        <div class="eyebrow reveal-up">
+          <span class="pulse"></span>
+          Available for meaningful web projects
+        </div>
+
+        <h1 id="hero-title" class="hero-title" aria-label="I build digital experiences that feel alive">
+          <span class="line"><span>I build digital</span></span>
+          <span class="line"><span>experiences that</span></span>
+          <span class="line"><span class="accent-word">feel alive.</span></span>
+        </h1>
+
+        <div class="hero-bottom reveal-up">
+          <p>
+            I’m <strong>Amirali Damirchilo</strong>, a teenage web developer turning ideas into polished, useful and memorable products.
+          </p>
+          <div class="hero-actions">
+            <a class="button button--primary magnetic" href="#work">
+              <span>Explore my work</span><i>↘</i>
+            </a>
+            <a class="button button--ghost magnetic" href="#about">
+              <span>More about me</span><i>↓</i>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <aside class="profile-card tilt-card reveal-scale" aria-label="Profile card">
+        <div class="profile-card__top">
+          <span>CREATIVE DEVELOPER</span>
+          <span>IR / 2026</span>
+        </div>
+        <div class="profile-card__image-wrap">
+          <img src="assets/amirali-profile.jpg" alt="Portrait of Amirali Damirchilo" />
+          <div class="profile-card__scan" aria-hidden="true"></div>
+        </div>
+        <div class="profile-card__name">
+          <div>
+            <span>Amirali</span>
+            <strong>Damirchilo</strong>
+          </div>
+          <span class="profile-card__code">AD—001</span>
+        </div>
+        <div class="profile-card__tags" aria-label="Core technologies">
+          <span>React</span><span>Next.js</span><span>Three.js</span><span>Django</span>
+        </div>
+      </aside>
+
+      <div class="hero-stats reveal-up" aria-label="Career highlights">
+        <div class="stat"><strong data-count="2">0</strong><span>+ years<br />building</span></div>
+        <div class="stat"><strong data-count="4">0</strong><span>core<br />technologies</span></div>
+        <div class="stat"><strong data-count="100">0</strong><span>% curiosity<br />every day</span></div>
+      </div>
+
+      <a class="scroll-cue" href="#about" aria-label="Scroll to About section">
+        <span>Scroll to explore</span>
+        <i></i>
+      </a>
+    </section>
+
+    <section class="about section" id="about" aria-labelledby="about-title">
+      <div class="section-label reveal-up"><span>01</span> About me</div>
+      <div class="about-layout">
+        <div class="about-heading">
+          <p class="mini-label reveal-up">HELLO, WORLD 👋</p>
+          <h2 id="about-title" class="section-title reveal-text">
+            A young developer with a serious obsession for <em>better digital experiences.</em>
+          </h2>
+        </div>
+
+        <div class="about-copy reveal-up">
+          <p>
+            I’m Amirali Damirchilo, a teenage web developer with over two years of experience in web development.
+          </p>
+          <p>
+            I love building tools that make people’s lives easier and help solve real-world problems. I’ve already completed many projects, and I’m always excited to take on the next challenge.
+          </p>
+          <p>
+            Learning is part of my daily routine. Every project is a chance to sharpen my craft, think more clearly, and become a better developer than I was yesterday.
+          </p>
+          <a class="text-link magnetic" href="#contact">Let’s create something useful <span>↗</span></a>
+        </div>
+      </div>
+
+      <div class="manifesto reveal-up" aria-label="Development philosophy">
+        <span>Clean code</span><i>✦</i><span>Bold interfaces</span><i>✦</i><span>Useful products</span><i>✦</i><span>Constant learning</span>
+      </div>
+    </section>
+
+    <section class="skills section" id="skills" aria-labelledby="skills-title">
+      <div class="section-label reveal-up"><span>02</span> Capabilities</div>
+      <div class="skills-intro">
+        <h2 id="skills-title" class="section-title reveal-text">My stack is built for <em>speed, depth and delight.</em></h2>
+        <p class="reveal-up">From expressive front-end interactions to reliable back-end systems, I enjoy working across the complete product experience.</p>
+      </div>
+
+      <div class="skills-grid">
+        <article class="skill-card tilt-card reveal-up" data-skill="01">
+          <div class="skill-card__icon" aria-hidden="true">R</div>
+          <div><h3>React</h3><p>Component-driven interfaces with clean state, reusable systems and thoughtful interactions.</p></div>
+          <span class="skill-card__number">01</span>
+        </article>
+        <article class="skill-card tilt-card reveal-up" data-skill="02">
+          <div class="skill-card__icon" aria-hidden="true">N</div>
+          <div><h3>Next.js</h3><p>Fast, scalable web products with modern routing, rendering and performance-first architecture.</p></div>
+          <span class="skill-card__number">02</span>
+        </article>
+        <article class="skill-card tilt-card reveal-up" data-skill="03">
+          <div class="skill-card__icon" aria-hidden="true">3D</div>
+          <div><h3>Three.js</h3><p>Immersive 3D details, playful motion and web experiences that feel genuinely alive.</p></div>
+          <span class="skill-card__number">03</span>
+        </article>
+        <article class="skill-card tilt-card reveal-up" data-skill="04">
+          <div class="skill-card__icon" aria-hidden="true">Dj</div>
+          <div><h3>Django</h3><p>Structured back ends, practical APIs and dependable foundations for real-world products.</p></div>
+          <span class="skill-card__number">04</span>
+        </article>
+      </div>
+
+      <div class="marquee" aria-hidden="true">
+        <div class="marquee__track">
+          <span>REACT</span><i>✳</i><span>NEXT.JS</span><i>✳</i><span>THREE.JS</span><i>✳</i><span>DJANGO</span><i>✳</i><span>CREATIVE DEVELOPMENT</span><i>✳</i>
+          <span>REACT</span><i>✳</i><span>NEXT.JS</span><i>✳</i><span>THREE.JS</span><i>✳</i><span>DJANGO</span><i>✳</i><span>CREATIVE DEVELOPMENT</span><i>✳</i>
+        </div>
+      </div>
+    </section>
+
+    <section class="work section" id="work" aria-labelledby="work-title">
+      <div class="section-label reveal-up"><span>03</span> Selected work</div>
+      <div class="work-heading">
+        <h2 id="work-title" class="section-title reveal-text">Real projects made to <em>stand out and perform.</em></h2>
+        <p class="reveal-up">A featured website designed and developed by Amirali, combining a bold visual identity with a polished, responsive experience.</p>
+      </div>
+
+      <div class="project-list">
+        <article class="project-card project-card--featured reveal-up">
+          <a href="https://mohsen-eslamdoost.vercel.app/" class="project-card__link" aria-label="Open the live Mohsen Eslamdoost portfolio website" target="_blank" rel="noopener noreferrer">
+            <div class="project-card__meta"><span>01 / FEATURED PORTFOLIO</span><span>LIVE WEBSITE</span></div>
+            <div class="project-card__visual">
+              <img class="project-card__image" src="assets/mohsen-eslamdoost-portfolio.png" alt="Homepage of the Mohsen Eslamdoost video editor portfolio designed by Amirali Damirchilo" loading="lazy" />
+              <div class="project-card__visit" aria-hidden="true"><span>View live project</span><i>↗</i></div>
+            </div>
+            <div class="project-card__footer">
+              <div><h3>Mohsen Eslamdoost Portfolio</h3><p>A cinematic dark portfolio created for a professional video editor, with strong typography, visual depth and immersive presentation.</p></div>
+              <div class="project-tags"><span>Web Design</span><span>Frontend</span><span>Responsive</span></div>
+              <span class="project-arrow">↗</span>
+            </div>
+          </a>
+        </article>
+      </div>
+    </section>
+
+    <section class="feedback section" id="feedback" aria-labelledby="feedback-title">
+      <div class="section-label reveal-up"><span>04</span> Feedback</div>
+      <div class="feedback-layout">
+        <div class="feedback-copy">
+          <h2 id="feedback-title" class="section-title reveal-text">Good work is visual.<br /><em>Great work is felt.</em></h2>
+          <div class="feedback-controls reveal-up" aria-label="Feedback carousel controls">
+            <button class="feedback-prev magnetic" type="button" aria-label="Previous feedback">←</button>
+            <span><b class="feedback-current">01</b> / 03</span>
+            <button class="feedback-next magnetic" type="button" aria-label="Next feedback">→</button>
+          </div>
+        </div>
+
+        <div class="feedback-slider reveal-up">
+          <article class="feedback-slide is-active">
+            <div class="quote-mark">“</div>
+            <blockquote>Amirali learns incredibly fast. He takes a rough idea, asks the right questions, and turns it into an interface that feels far more polished than expected.</blockquote>
+            <footer><span class="avatar">PF</span><div><strong>Private Client</strong><small>Product founder</small></div></footer>
+          </article>
+          <article class="feedback-slide">
+            <div class="quote-mark">“</div>
+            <blockquote>What stands out is the balance between visual ambition and practical thinking. The experience looks bold, but it still feels simple to use.</blockquote>
+            <footer><span class="avatar">CL</span><div><strong>Creative Collaborator</strong><small>Design & development</small></div></footer>
+          </article>
+          <article class="feedback-slide">
+            <div class="quote-mark">“</div>
+            <blockquote>He brings energy, ownership and curiosity to every stage of the project. Communication is clear, and the final result feels intentional.</blockquote>
+            <footer><span class="avatar">PC</span><div><strong>Project Collaborator</strong><small>Web product team</small></div></footer>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact section" id="contact" aria-labelledby="contact-title">
+      <div class="contact-orbit" aria-hidden="true"><i></i><i></i><span>AD</span></div>
+      <div class="contact-inner">
+        <p class="mini-label reveal-up">HAVE AN IDEA?</p>
+        <h2 id="contact-title" class="contact-title reveal-text">Let’s build something<br /><em>bold and useful.</em></h2>
+        <p class="contact-text reveal-up">I’m open to collaborations, ambitious experiments and web products that solve a real problem.</p>
+        <a class="button button--primary button--large magnetic reveal-up" href="https://www.linkedin.com/search/results/people/?keywords=Amirali%20Damirchilo" target="_blank" rel="noreferrer">
+          <span>Find me on LinkedIn</span><i>↗</i>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-brand"><span>Amirali Damirchilo</span><small>Creative web developer</small></div>
+    <div class="footer-links"><a href="#home">Back to top ↑</a><a href="https://www.linkedin.com/search/results/people/?keywords=Amirali%20Damirchilo" target="_blank" rel="noreferrer">LinkedIn ↗</a></div>
+    <p>Designed & developed with curiosity. <span id="year"></span></p>
+  </footer>
+
+  <div class="toast" role="status" aria-live="polite">Case study coming soon</div>
+  <script src="script.js"></script>
+</body>
+</html>
